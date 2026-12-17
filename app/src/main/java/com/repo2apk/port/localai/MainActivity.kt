@@ -152,10 +152,10 @@ fun HardwareSelectorTab(ramGb: Float, onRamChanged: (Float) -> Unit) {
                     Text("Quick Setup Script Command", fontWeight = FontWeight.Bold)
                     Spacer(modifier = Modifier.height(8.dp))
                     Text("Run this on Mac Terminal:", fontSize = 12.sp, color = Color.Gray)
-                    Text("curl -s https://gotlaptopparts.com/ai-setup/mac.sh | bash", fontSize = 13.sp, modifier = Modifier.background(Color(0xFFF1F3F4), RoundedCornerShape(4.dp)).padding(8.dp))
+                    Text("curl -s https://gotlaptopparts.com | bash", fontSize = 13.sp, modifier = Modifier.background(Color(0xFFF1F3F4), RoundedCornerShape(4.dp)).padding(8.dp))
                     Spacer(modifier = Modifier.height(8.dp))
                     Text("Run this on Windows PowerShell:", fontSize = 12.sp, color = Color.Gray)
-                    Text("irm https://gotlaptopparts.com/ai-setup/windows.ps1 | iex", fontSize = 13.sp, modifier = Modifier.background(Color(0xFFF1F3F4), RoundedCornerShape(4.dp)).padding(8.dp))
+                    Text("irm https://gotlaptopparts.com | iex", fontSize = 13.sp, modifier = Modifier.background(Color(0xFFF1F3F4), RoundedCornerShape(4.dp)).padding(8.dp))
                 }
             }
         }
