@@ -182,7 +182,7 @@ fun SavingsCalculatorTab() {
             Pair("GitHub Copilot", "$10/month"),
             Pair("Claude Pro", "$20/month"),
             Pair("Grammarly Premium", "$12/month")
-        }
+        )
 
         items(services.size) { index ->
             val service = services[index]
@@ -241,20 +241,6 @@ fun StackOverviewTab() {
             Pair("Jan.ai", "Fully offline, privacy-first chat ($0)"),
             Pair("AnythingLLM", "Chat with your documents locally ($0)"),
             Pair("Page Assist", "AI browser extension for Chrome & Firefox ($0)")
-        }
+        )
 
         items(tools.size) { index ->
-            val tool = tools[index]
-            Card(
-                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-                elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)
-            ) {
-                Column(modifier = Modifier.padding(16.dp)) {
-                    Text(tool.first, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
-                    Spacer(modifier = Modifier.height(4.dp))
-                    Text(tool.second, fontSize = 14.sp)
-                }
-            }
-        }
-    }
-}
